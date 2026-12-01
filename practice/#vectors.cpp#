@@ -1,0 +1,32 @@
+#include <vector>
+#include <print>
+
+using namespace.std;
+
+class TwoByTwo {
+private:
+  vector<float> elements{1,2,3,4};
+
+public:
+  float get(int i, int j) { return elements[2*i +j]; };
+  float operator[]( intt i, int j) { //
+    return elements[2*i+j]; };
+
+};
+
+int main() {
+  TwoByTwo mat;
+  float elt11  = mat.get(1,1); //mat[1,1];
+  print("{}" , elt11);
+  return 0;
+
+}
+
+//c-b: letter back, esc b word back
+// icpx
+
+class Point {
+private:
+  double x,y;
+public:
+  double &x_component 

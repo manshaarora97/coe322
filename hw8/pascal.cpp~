@@ -1,0 +1,129 @@
+File Edit Options Buffers Tools Help                                                                  
+// Homework 8: Pascal's Triagle
+//starting of with excersize 6 and working my way up
+
+#include <iostream>
+#include <vector>
+#include <string>
+
+using namespace std;
+
+// k spaces
+void print_spaces(int k) {
+  for (int i = 0; i < k; i++)
+    {
+      cout<<"";
+    }
+}
+// how many digits a number will have
+int count_digits(long long x) {
+  int digits = 1;
+  while(x >= 10)
+    {
+      x = x / 10;
+      digits++;
+
+    }
+  return digits;
+
+}
+
+
+class TriangleStorage {
+private:
+
+  vector<long long> data; // all the numbers in the data set
+  int rows; //number of rows
+
+  int position(int r, int c) {
+    if (r < 1 || c < 1 || c > r)
+      throw string("that spot is not in the triangle"); //exception 
+
+    return r * (r-1) / 2 + (c-1);
+
+  }
+
+  
+
+  //how many numbers in each row of n value
+  int size_needed(int n)
+  {
+    return n * (n+1) / 2;
+
+  }
+
+
+
+public:
+  int nrwos() {
+    return rows;
+
+  }
+
+  //Excersize 8
+  void set(int r, int c, long long value) {
+    data.at(position(r,c)) = value;
+  }
+
+  long long get(int r, int c) {
+    return data.at(position(r,c));
+
+  }
+
+
+  // excersize 9
+
+  long long &operator[](int r, int c) {
+    int p = position( r,c)
+
+      if (r > rows) {
+	rows = r;
+	data.resize(size_needed(rows));
+	// to add new space at end without moving old numbers
+      }
+    return data[p]
+
+      }
+};
+
+//excerize 6
+
+Class Pascal {
+ private:
+
+ TriangleStorage tri;
+ int n;
+
+ public:
+ Pascal(int n) : n(n) {
+   for(int r = 1; r <= n; r++) {
+     for(int c = 1; c <= r; c++) {
+       if(c == 1 || c == r) {
+
+	 tri[r,c] = 1; //ends of the rows are always 1
+       } else {
+	 //add two numbers above to create all the other numbers
+	 tri[r,c] = tri[r-1, c-1] + tri[r - 1, c];
+       }
+     }
+   }
+ }
+
+ //get number in each row and column
+
+ long long getvalue(int i, int j) {
+   
+   return tri.get(i, j);
+
+ }
+
+ long long operator[](int i, int j) {
+
+   return tri.get(i ,j);
+
+ }
+
+  
+  
+  
+  

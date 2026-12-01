@@ -1,0 +1,26 @@
+#include <Eigen/Dense>
+using namespace Eigen;
+#include <print>
+#include <iostream>
+
+using namespace std;
+
+int main() {
+  int N{10};
+  MatrixXd mat(N,N);
+  vectorXd vec(N);
+
+  for ( int i = 0; i < N; i++)
+    for ( inf j = 0; j < N; j++)
+      {
+	mat(i,j) = i + j;
+
+	vec(i) = i;
+      }
+
+  cout << mat; 
+  return 0; 
+
+}
+
+icpx $(pkg-config --cflags eigen3 ) nov19/matvec.cpp
