@@ -1,0 +1,15 @@
+Homework 11: mosquito random walk -- vector vs array timings
+
+Machine / compiler: <CPU, g++ version>
+Flags: -std=c++17 -O2
+Dimension: 3
+
+   n          vector (s)    array (s)    ratio (vector/array)
+   1,000,000     
+   10,000,000    
+   100,000,000   
+
+Observations:
+- <which is faster and by how much>
+- <why: vector allocates on the heap in every random_step call; array is on the stack>
+- <does the mean distance grow like sqrt(n)?>
