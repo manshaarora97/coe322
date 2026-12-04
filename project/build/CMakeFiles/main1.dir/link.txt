@@ -1,0 +1,1 @@
+/opt/apps/gcc/13.2.0/bin/c++ CMakeFiles/main1.dir/src/main1.cpp.o -o main1  libweblib.a
