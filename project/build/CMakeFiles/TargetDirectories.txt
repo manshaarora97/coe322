@@ -1,4 +1,7 @@
 /home1/11286/manshaarora97/coe322/project/build/CMakeFiles/weblib.dir
 /home1/11286/manshaarora97/coe322/project/build/CMakeFiles/main1.dir
+/home1/11286/manshaarora97/coe322/project/build/CMakeFiles/walk.dir
+/home1/11286/manshaarora97/coe322/project/build/CMakeFiles/pagerank.dir
+/home1/11286/manshaarora97/coe322/project/build/CMakeFiles/tests.dir
 /home1/11286/manshaarora97/coe322/project/build/CMakeFiles/edit_cache.dir
 /home1/11286/manshaarora97/coe322/project/build/CMakeFiles/rebuild_cache.dir

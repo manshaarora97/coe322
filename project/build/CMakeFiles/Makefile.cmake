@@ -49,4 +49,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/weblib.dir/DependInfo.cmake"
   "CMakeFiles/main1.dir/DependInfo.cmake"
+  "CMakeFiles/walk.dir/DependInfo.cmake"
+  "CMakeFiles/pagerank.dir/DependInfo.cmake"
+  "CMakeFiles/tests.dir/DependInfo.cmake"
   )

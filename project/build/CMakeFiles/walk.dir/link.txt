@@ -1,0 +1,1 @@
+/opt/apps/gcc/13.2.0/bin/c++ CMakeFiles/walk.dir/src/walk.cpp.o -o walk  libweblib.a

@@ -1,0 +1,5 @@
+1 Most landings on one page: 38 Fully connected: 0 Diameter: 35 
+2 Most landings on one page: 36 Fully connected: 0 Diameter: 22 
+3 Most landings on one page: 26 Fully connected: 0 Diameter: 15 
+5 Most landings on one page: 22 Fully connected: 0 Diameter: 11 
+8 Most landings on one page: 19 Fully connected: 0 Diameter: 7 

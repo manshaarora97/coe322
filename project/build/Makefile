@@ -142,6 +142,45 @@ main1/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main1.dir/build.make CMakeFiles/main1.dir/build
 .PHONY : main1/fast
 
+#=============================================================================
+# Target rules for targets named walk
+
+# Build rule for target.
+walk: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 walk
+.PHONY : walk
+
+# fast build rule for target.
+walk/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/walk.dir/build.make CMakeFiles/walk.dir/build
+.PHONY : walk/fast
+
+#=============================================================================
+# Target rules for targets named pagerank
+
+# Build rule for target.
+pagerank: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pagerank
+.PHONY : pagerank
+
+# fast build rule for target.
+pagerank/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pagerank.dir/build.make CMakeFiles/pagerank.dir/build
+.PHONY : pagerank/fast
+
+#=============================================================================
+# Target rules for targets named tests
+
+# Build rule for target.
+tests: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests
+.PHONY : tests
+
+# fast build rule for target.
+tests/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/build
+.PHONY : tests/fast
+
 src/main1.o: src/main1.cpp.o
 .PHONY : src/main1.o
 
@@ -165,6 +204,78 @@ src/main1.s: src/main1.cpp.s
 src/main1.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main1.dir/build.make CMakeFiles/main1.dir/src/main1.cpp.s
 .PHONY : src/main1.cpp.s
+
+src/pagerank.o: src/pagerank.cpp.o
+.PHONY : src/pagerank.o
+
+# target to build an object file
+src/pagerank.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pagerank.dir/build.make CMakeFiles/pagerank.dir/src/pagerank.cpp.o
+.PHONY : src/pagerank.cpp.o
+
+src/pagerank.i: src/pagerank.cpp.i
+.PHONY : src/pagerank.i
+
+# target to preprocess a source file
+src/pagerank.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pagerank.dir/build.make CMakeFiles/pagerank.dir/src/pagerank.cpp.i
+.PHONY : src/pagerank.cpp.i
+
+src/pagerank.s: src/pagerank.cpp.s
+.PHONY : src/pagerank.s
+
+# target to generate assembly for a file
+src/pagerank.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/pagerank.dir/build.make CMakeFiles/pagerank.dir/src/pagerank.cpp.s
+.PHONY : src/pagerank.cpp.s
+
+src/tests.o: src/tests.cpp.o
+.PHONY : src/tests.o
+
+# target to build an object file
+src/tests.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/tests.cpp.o
+.PHONY : src/tests.cpp.o
+
+src/tests.i: src/tests.cpp.i
+.PHONY : src/tests.i
+
+# target to preprocess a source file
+src/tests.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/tests.cpp.i
+.PHONY : src/tests.cpp.i
+
+src/tests.s: src/tests.cpp.s
+.PHONY : src/tests.s
+
+# target to generate assembly for a file
+src/tests.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tests.dir/build.make CMakeFiles/tests.dir/src/tests.cpp.s
+.PHONY : src/tests.cpp.s
+
+src/walk.o: src/walk.cpp.o
+.PHONY : src/walk.o
+
+# target to build an object file
+src/walk.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/walk.dir/build.make CMakeFiles/walk.dir/src/walk.cpp.o
+.PHONY : src/walk.cpp.o
+
+src/walk.i: src/walk.cpp.i
+.PHONY : src/walk.i
+
+# target to preprocess a source file
+src/walk.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/walk.dir/build.make CMakeFiles/walk.dir/src/walk.cpp.i
+.PHONY : src/walk.cpp.i
+
+src/walk.s: src/walk.cpp.s
+.PHONY : src/walk.s
+
+# target to generate assembly for a file
+src/walk.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/walk.dir/build.make CMakeFiles/walk.dir/src/walk.cpp.s
+.PHONY : src/walk.cpp.s
 
 src/web_lib.o: src/web_lib.cpp.o
 .PHONY : src/web_lib.o
@@ -199,10 +310,22 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... main1"
+	@echo "... pagerank"
+	@echo "... tests"
+	@echo "... walk"
 	@echo "... weblib"
 	@echo "... src/main1.o"
 	@echo "... src/main1.i"
 	@echo "... src/main1.s"
+	@echo "... src/pagerank.o"
+	@echo "... src/pagerank.i"
+	@echo "... src/pagerank.s"
+	@echo "... src/tests.o"
+	@echo "... src/tests.i"
+	@echo "... src/tests.s"
+	@echo "... src/walk.o"
+	@echo "... src/walk.i"
+	@echo "... src/walk.s"
 	@echo "... src/web_lib.o"
 	@echo "... src/web_lib.i"
 	@echo "... src/web_lib.s"
