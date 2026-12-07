@@ -1,5 +1,5 @@
-# plot.py: turns the numbers in the data/ folder into pictures.
-# Run it from the project folder with:  python3 plot.py
+# plot.py: turns the numbers in the data/ folder into pictues.
+
 
 # matplotlib is the library that draws charts.
 import matplotlib
@@ -12,11 +12,11 @@ import os
 os.makedirs("figures", exist_ok=True)
 
 
-# ------------------------------------------------------------
+
 # Chart 1: how many fake pages are needed to rank first?
 # Each line of data/seo.txt looks like:   50 4
 # which means: 50 fake pages, target page ended up at rank 4.
-# ------------------------------------------------------------
+
 
 fake_pages = []   # empty list for the first column
 ranks = []        # empty list for the second column
@@ -37,11 +37,11 @@ plt.title("Figure 1: Effect of fake pages on rank")
 plt.savefig("figures/seo.pdf")          # save the chart as a PDF
 
 
-# ------------------------------------------------------------
+
 # Chart 2: how long one click takes, linked structure vs matrix.
 # Each line of data/size.txt looks like:   1000 32 311 39779
 # which means: pages, iterations, linked time, matrix time.
-# ------------------------------------------------------------
+
 
 sizes = []
 linked_times = []
@@ -67,12 +67,12 @@ plt.legend()                # show the box that says which line is which
 plt.savefig("figures/timing.pdf")
 
 
-# ------------------------------------------------------------
+
 # Chart 3: diameter of the web vs average links per page.
 # Each line of data/links.txt looks like:
 #   5 Most landings on one page: 22 Fully connected: 0 Diameter: 11
 # The first piece is the number of links, the LAST piece is the diameter.
-# ------------------------------------------------------------
+
 
 links = []
 diameters = []
@@ -92,3 +92,5 @@ plt.title("Figure 3: Diameter vs links per page")
 plt.savefig("figures/diameter.pdf")
 
 print("Done! Look in the figures folder.")
+
+plt.savefig("figures/seo.png", dpi=300, bbox_inches="tight")
