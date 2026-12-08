@@ -1,15 +1,14 @@
-# plot.py: turns the numbers in the data/ folder into pictues.
+# plot.py: turns the numbers in the data/ folder into pictues and all the pictures are in the flie 'figures'
+# Had a lot of experience plotting in last coe class (in python) 
 
 
-# matplotlib is the library that draws charts.
 import matplotlib
-matplotlib.use("Agg")           # draw to files, not to a window (needed on a cluster)
-import matplotlib.pyplot as plt  # "plt" is a short nickname for the plotting tools
-import os
+matplotlib.use("Agg")           #using this so it can  draw to files, not to a window (needed on a cluster) (did some research on this) 
+import matplotlib.pyplot as plt  #plotting tools
+import os #researched- py library for more tools i can use 
 
-# Make a folder called "figures" to put the pictures in.
-# exist_ok=True means: no error if the folder already exists.
-os.makedirs("figures", exist_ok=True)
+
+os.makedirs("figures", exist_ok=True) #making figures and making sure the folder exists
 
 
 
@@ -22,11 +21,11 @@ fake_pages = []   # empty list for the first column
 ranks = []        # empty list for the second column
 
 file = open("data/seo.txt")     # open the file
-for line in file:               # go through it one line at a time
+for line in file:               # iterating through each value of the file 
     parts = line.split()        # cut the line into pieces at the spaces
-    fake_pages.append(int(parts[0]))   # first piece -> fake_pages list (as a whole number)
-    ranks.append(int(parts[1]))        # second piece -> ranks list
-file.close()                    # always close a file when finished
+    fake_pages.append(int(parts[0]))   # first piece =  fake_pages list (as a whole number)
+    ranks.append(int(parts[1]))        # second piece =  ranks list
+file.close()                    
 
 plt.figure()                            # start a new, blank chart
 plt.plot(fake_pages, ranks, "o-")       # draw dots joined by lines
@@ -69,8 +68,7 @@ plt.savefig("figures/timing.pdf")
 
 
 # Chart 3: diameter of the web vs average links per page.
-# Each line of data/links.txt looks like:
-#   5 Most landings on one page: 22 Fully connected: 0 Diameter: 11
+# Each line of data/links.txt looks like:  5 Most landings on one page: 22 Fully connected: 0 Diameter: 11
 # The first piece is the number of links, the LAST piece is the diameter.
 
 
