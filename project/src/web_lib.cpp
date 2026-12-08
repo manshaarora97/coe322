@@ -165,7 +165,7 @@ vector<vector<double>> Web::adjacency_matrix() const {
   vector<vector<double>> W( n,vector<double>(n,0.) );
   for ( int i=0; i<n; ++i )
     for ( int l=0; l<pages.at(i)->number_of_links(); ++l )
-      W.at(i).at( pages.at(i)->click(l)->global_ID() ) = 1.;
+      W.at(i).at( pages.at(i)->click(l)->global_ID() ) +=  1.;
   return W;
 };
 

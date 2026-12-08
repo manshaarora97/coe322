@@ -16,7 +16,7 @@ int converge( const Web& internet,ProbabilityDistribution& state,double tol ) {
     ++iterations;
     if (change<tol || iterations>10000) break;
   }
-  return iterations;
+  return iterations; // Run PageRank/power iteration until the probability distribution converges within 1e-10
 }
 
 int main( int argc,char **argv ) {
@@ -38,21 +38,21 @@ int main( int argc,char **argv ) {
   // SEO experiment: pick a target and add fake pages linking to it
   int target = netsize/2;
   cout << "Target rank before: " << state.rank_of(target) << '\n';
-  auto target_page = internet.page(target);
+  auto target_page = internet.page(target); //make n fake pages and record its initial ranking 
   for ( int f=0; f<nfake; ++f ) {
     auto fake = internet.add_page( "fake"+to_string(f) );
     fake->add_link(target_page);
   }
-  ProbabilityDistribution state2( internet.number_of_pages() );
+  ProbabilityDistribution state2( internet.number_of_pages() ); //I renitialized the new probabbility distribution for the network and recomputed the rank
   state2.set_random();
   converge( internet,state2,1.e-10 );
   cout << nfake << " fake pages: target rank " << state2.rank_of(target) << '\n';
 
   // timing: linked structure versus matrix
-  ProbabilityDistribution a( internet.number_of_pages() );
+  ProbabilityDistribution a( internet.number_of_pages() ); //create random initial state vector
   a.set_random();
 
-  auto start_time = myclock::now();
+  auto start_time = myclock::now(); //timing the transition pointer based structure 
   auto b = internet.globalclick(a);
   auto duration = myclock::now()-start_time;
   cout << "linked click: "
